@@ -2,7 +2,9 @@
 
 ## Important Information
 
-
+* Sample sheet must be saved as SampleSheet.csv in root directory that contains all files as mentioned on the main README.
+* Sample sheet can only be used with CEL-Seq2 library prepped cells.
+* Future developments will expand the sample sheet use to begin at various steps in the pipeline.
 
 ## Sample Sheet descriptions
 
