@@ -8,6 +8,8 @@
 
 ### [HEADER]
 
+![Header](https://github.com/tbeaux18/FatFlies_scRNA/blob/master/sample_sheet_images/sample_sheet_header.png)
+
 Date: Input the date that you are running test data 
 Run_name : This can be something like 
 Library_Prep: this should remain cel-seq2, unless you begin to use a new library prep method 
